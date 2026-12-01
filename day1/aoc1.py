@@ -4,7 +4,7 @@ import polars as pl
 if __name__ == "__main__":
     counts = ( pl
         .read_csv(
-            "aoc/aoc1.csv", 
+            "day1/aoc1.csv", 
             has_header=False
         )
         .group_by("column_0")
