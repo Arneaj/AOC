@@ -8,9 +8,7 @@ if __name__ == "__main__":
             has_header=False
         )
         .group_by("column_0")
-        .agg(
-            pl.len()
-        )
+        .agg(pl.len())
         .sort(
             "len", 
             descending=True
